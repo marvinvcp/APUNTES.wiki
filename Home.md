@@ -1,4 +1,4 @@
-###[Diferencia entre IP publica y Privada](http://windowsespanol.about.com/od/RedesYDispositivos/f/IP-Fija-IP-Dinamica-DHCP.htm)
+#[Diferencia entre IP publica y Privada](http://windowsespanol.about.com/od/RedesYDispositivos/f/IP-Fija-IP-Dinamica-DHCP.htm)
 ![GOOGLE](http://grabilla.com/0510c-713357c1-1b9e-4d9f-8917-a4c7624ecc1e.png)
 
 IP Pública
@@ -51,4 +51,19 @@ Para conectar una red privada con Internet (u otra red) hace falta una especie d
 El NAT sirve de puente o intermediario. Permite cosas como poder entrar desde tu PC (que tiene una IP privada) en el servidor donde está un sitio web (que tiene una IP pública).
 ###¿Que es FQDN?
 ###¿Enumera Servicios de Servidores.Ejemplo de WEB ?
+####Servidor de Correo:
+Es el servidor que almacena, envía, recibe y realiza todas las operaciones relacionadas con el e-mail de sus clientes.
+####Servidor Proxy:
+Es el servidor que actúa de intermediario de forma que el servidor que recibe una petición no conoce quién es el cliente que verdaderamente está detrás de esa petición.
+####Servidor Web:
+Almacena principalmente documentos HTML (son documentos a modo de archivos con un formato especial para la visualización de páginas web en los navegadores de los clientes), imágenes, videos, texto, presentaciones, y en general todo tipo de información. Además se encarga de enviar estas informaciones a los clientes.
+####Servidor de Base de Datos:
+Da servicios de almacenamiento y gestión de bases de datos a sus clientes. Una base de datos es un sistema que nos permite almacenar grandes cantidades de información. Por ejemplo, todos los datos de los clientes de un banco y sus movimientos en las cuentas.
+####Servidores Clúster:
+Son servidores especializados en el almacenamiento de la información teniendo grandes capacidades de almacenamiento y permitiendo evitar la pérdida de la información por problemas en otros servidores.
+####Servidores Dedicados:
+Como ya expresamos anteriormente, hay servidores compartidos si hay varias personas o empresas usando un mismo servidor, o dedicados que son exclusivos para una sola persona o empresa.
+####Servidores  de imágenes:
+Recientemente también se han popularizado servidores especializados en imágenes, permitiendo alojar gran cantidad de imágenes sin consumir recursos de nuestro servidor web en almacenamiento o para almacenar fotografías personales, profesionales, etc. Algunos gratuitos pueden ser: www.imgur.com, www.photobucket.com, www.flickr.com de Yahoo, o picasaweb.google.com de Google.
+
 ###¿Que es un servidor y un cliente?
