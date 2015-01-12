@@ -50,6 +50,7 @@ Para conectar una red privada con Internet (u otra red) hace falta una especie d
 
 El NAT sirve de puente o intermediario. Permite cosas como poder entrar desde tu PC (que tiene una IP privada) en el servidor donde está un sitio web (que tiene una IP pública).
 ###¿Que es FQDN?
+Un FQDN (sigla en inglés de fully qualified domain name) es un nombre que incluye el nombre de la computadora y el nombre de dominio asociado a ese equipo. Por ejemplo, dada la computadora llamada «serv1» y el nombre de dominio «bar.com.», el FQDN será «serv1.bar.com.»; a su vez, un FQDN asociado a serv1 podría ser «post.serv1.bar.com.». En los sistemas de nombre de dominio de zonas, y más especialmente en los FQDN, los nombres de domino se especificarán con un punto al final del nombre.
 ###¿Enumera Servicios de Servidores.Ejemplo de WEB ?
 ####Servidor de Correo:
 Es el servidor que almacena, envía, recibe y realiza todas las operaciones relacionadas con el e-mail de sus clientes.
@@ -67,3 +68,6 @@ Como ya expresamos anteriormente, hay servidores compartidos si hay varias perso
 Recientemente también se han popularizado servidores especializados en imágenes, permitiendo alojar gran cantidad de imágenes sin consumir recursos de nuestro servidor web en almacenamiento o para almacenar fotografías personales, profesionales, etc. Algunos gratuitos pueden ser: www.imgur.com, www.photobucket.com, www.flickr.com de Yahoo, o picasaweb.google.com de Google.
 
 ###¿Que es un servidor y un cliente?
+un servidor es una computadora en donde se almacenan las paginas web con todos sus datos a la cual se puede acceder desde cualquier parte a esos archivos o paginas 
+
+y un cliente FTP es un progrma por el cual administras la conexion y datos a un servidor atravez del puerto FTP que en ingles significa FILE TRANSFER PROTOCOL o protocolo de transferencia de archivos
