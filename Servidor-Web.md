@@ -1,4 +1,4 @@
-1. ¿que es apache, mysqi, php?
+#1. ¿que es apache, mysqi, php?
 
 ***APACHE:***
 
@@ -29,16 +29,13 @@ MySQL es usado por muchos sitios web grandes y populares, como Wikipedia,2 Googl
 
  Es un lenguaje de código abierto muy popular, adecuado para desarrollo web y que puede ser incrustado en HTML. Es popular porque un gran número de páginas y portales web están creadas con PHP. Código abierto significa que es de uso libre y gratuito para todos los programadores que quieran usarlo. Incrustado en HTML significa que en un mismo archivo vamos a poder combinar código PHP con código HTML, siguiendo unas reglas.
 
-
- 
-
 PHP se utiliza para generar páginas web dinámicas. Recordar que llamamos página estática a aquella cuyos contenidos permanecen siempre igual, mientras que llamamos páginas dinámicas a aquellas cuyo contenido no es el mismo siempre. Por ejemplo, los contenidos pueden cambiar en base a los cambios que haya en una base de datos, de búsquedas o aportaciones de los usuarios, etc.
 
 ¿Cómo trabaja PHP? El lenguaje PHP se procesa en servidores, que son potentes ordenadores con un software y hardware especial. Cuando se escribe una dirección tipo http://www.aprenderaprogramar.com/index.php en un navegador web como Internet Explorer, Firefox o Chrome, ¿qué ocurre? Se envían los datos de la solicitud al servidor que los procesa, reúne los datos (por eso decimos que es un proceso dinámico) y el servidor lo que devuelve es una página HTML como si fuera estática.
 
 El esquema es: Petición de página web al servidor --> El servidor recibe la petición, reúne la información necesaria consultando a bases de datos o a otras páginas webs, otros servidores, etc --> El servidor responde enviando una página web “normal” (estática) pero cuya creación ha sido dinámica (realizando procesos de modo que la página web devuelta no siempre es igual).
 
-2. ¿que es lamp, wamp, mamp?
+#2. ¿que es lamp, wamp, mamp?
 
 ***LAMP:***LAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 
@@ -52,8 +49,33 @@ A pesar de que el origen de estos programas de código abierto no han sido espec
 
 Ampliamente promocionado por el editor de la editorial O'Reilly, Dale Dougherty, a sugerencia de David Axmark y Monty Widenius desarrolladores de MySQL, la influencia de la editorial O'Reilly en el mundo del software libre hizo que el término se popularizara rápidamente en todo el mundo.
 
-3. ¿enumera lenguajes de programación ?
+***WAMP:***
 
-4. ¿Enumera lenguaje de programación para desarrollar webs?
+WAMP  acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 
-5. ¿Requisitos minimos de un ordenador para instarla Ubuntu Server versiones 9.10.12.14?
+Windows, como sistema operativo;
+Apache, como Servidor web;
+MySQL, como gestor de bases de datos;
+PHP (generalmente), Perl, o Pyton, como lenguaje de programación.
+ El uso de un WAMP permite servir páginas html a internet, además de poder gestionar datos en ellas, al mismo tiempo un WAMP, proporciona lenguajes de programación para desarrollar aplicaciones web.
+
+ ¿QUE ES WAMP SERVER?
+
+WampServer es un entorno de desarrollo web para Windows con el que se puede crear aplicaciones web con Apache, PHP y bases de datos MySQL database. También incluye PHPMyAdmin y SQLiteManager para manejar tus bases de datos en un plis plas.
+
+ CARACTERÍSTICAS
+
+Provee a los desarrolladores con los cuatro elementos necesarios para un servidor web: un Sistema Operativo (Window), un manejador de base de datos (MySQL), un software para servidor web (Apache) y un software de programación script Web (PHP (generalmente), Python o PERL), debiendo su nombre a dichas herramientas. Lo mejor de todo es que WAMPServer es completamente gratuito. WAMP incluye, además de las últimas versiones de Apache, PHP Y MySQL, versiones anteriores de las mismas, para el caso de que se quiera testear en un entorno de desarrollo particular.
+
+***MAMP:***
+
+
+#3. ¿Enumera lenEl acrónimo MAMP se refiere al conjunto de programas software comúnmente usados para desarrollar sitios web dinámicos sobre sistemas operativos Apple Macintosh, MAC OS X.
+- Mac OS X: Sistema operativo.
+- Apache: Servidor Web.
+- MySQL: Sistema Gestor de Bases de Datos.
+- PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.guajes de programación ?
+
+#4. ¿Enumera lenguaje de programación para desarrollar webs?
+
+#5. ¿Requisitos minimos de un ordenador para instarla Ubuntu Server versiones 9.10.12.14?
