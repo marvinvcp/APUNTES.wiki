@@ -150,8 +150,13 @@ Es cierto que las bases de datos basadas en desarrollos No SQL están creciendo 
 
 -Procesador:1000MHz o 1 GHz
 -RAM: 512MB a Mas 
+
 -Espacio en el disco duro: 10GB(swapincluida.)
+
 -Tarjeta grafica y monitor capaz de soportar una resolucion 1024x768p
+
 -Lector de DVD puerto USB.
+
 -Conexion a Internet puede ser util
+
 -Tarjetas Graphicas 915 o superior,Nvidia,ATI MODELO Redeon HD 2000
