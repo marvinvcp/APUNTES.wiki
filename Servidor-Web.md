@@ -143,3 +143,15 @@ Java es un lenguaje controvertido. Criticado por muchos, a pesar de sus conocido
 Es cierto que las bases de datos basadas en desarrollos No SQL están creciendo en popularidad en los últimos tiempos, pero sigue habiendo una tremenda base instalada que precisamente se basa en SQL y sus derivados. Teniendo además en cuenta el auge de fenómenos como el Big Data, cada vez más empresas demandan a expertos en programación para bases de datos y ahí SQL sigue siendo el Rey.
 
 #4.¿Requisitos minimos de un ordenador para instarla Ubuntu Server versiones 9.10.12.14?
+
+#Ubuntu Server 14.04:
+
+***Requisitos Mínimos:***
+
+-Procesador:1000MHz o 1 GHz
+-RAM: 512MB a Mas 
+-Espacio en el disco duro: 10GB(swapincluida.)
+-Tarjeta grafica y monitor capaz de soportar una resolucion 1024x768p
+-Lector de DVD puerto USB.
+-Conexion a Internet puede ser util
+-Tarjetas Graphicas 915 o superior,Nvidia,ATI MODELO Redeon HD 2000
