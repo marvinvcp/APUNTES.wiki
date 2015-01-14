@@ -1,3 +1,5 @@
+![google](http://grabilla.com/0510e-b0ac0442-98fe-406e-8aba-011e3dfd888b.png)
+
 #1. ¿que es apache, mysqi, php?
 
 ***APACHE:***
@@ -34,7 +36,7 @@ PHP se utiliza para generar páginas web dinámicas. Recordar que llamamos pági
 ¿Cómo trabaja PHP? El lenguaje PHP se procesa en servidores, que son potentes ordenadores con un software y hardware especial. Cuando se escribe una dirección tipo http://www.aprenderaprogramar.com/index.php en un navegador web como Internet Explorer, Firefox o Chrome, ¿qué ocurre? Se envían los datos de la solicitud al servidor que los procesa, reúne los datos (por eso decimos que es un proceso dinámico) y el servidor lo que devuelve es una página HTML como si fuera estática.
 
 El esquema es: Petición de página web al servidor --> El servidor recibe la petición, reúne la información necesaria consultando a bases de datos o a otras páginas webs, otros servidores, etc --> El servidor responde enviando una página web “normal” (estática) pero cuya creación ha sido dinámica (realizando procesos de modo que la página web devuelta no siempre es igual).
-
+![google](http://grabilla.com/0510e-b945e107-fe33-4461-945c-87693607e9f9.png)
 #2. ¿que es lamp, wamp, mamp?
 
 ***LAMP:***LAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
@@ -139,4 +141,3 @@ Java es un lenguaje controvertido. Criticado por muchos, a pesar de sus conocido
 Es cierto que las bases de datos basadas en desarrollos No SQL están creciendo en popularidad en los últimos tiempos, pero sigue habiendo una tremenda base instalada que precisamente se basa en SQL y sus derivados. Teniendo además en cuenta el auge de fenómenos como el Big Data, cada vez más empresas demandan a expertos en programación para bases de datos y ahí SQL sigue siendo el Rey.
 
 #4.¿Requisitos minimos de un ordenador para instarla Ubuntu Server versiones 9.10.12.14?
-
