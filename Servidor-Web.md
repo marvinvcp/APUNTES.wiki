@@ -36,7 +36,9 @@ PHP se utiliza para generar páginas web dinámicas. Recordar que llamamos pági
 ¿Cómo trabaja PHP? El lenguaje PHP se procesa en servidores, que son potentes ordenadores con un software y hardware especial. Cuando se escribe una dirección tipo http://www.aprenderaprogramar.com/index.php en un navegador web como Internet Explorer, Firefox o Chrome, ¿qué ocurre? Se envían los datos de la solicitud al servidor que los procesa, reúne los datos (por eso decimos que es un proceso dinámico) y el servidor lo que devuelve es una página HTML como si fuera estática.
 
 El esquema es: Petición de página web al servidor --> El servidor recibe la petición, reúne la información necesaria consultando a bases de datos o a otras páginas webs, otros servidores, etc --> El servidor responde enviando una página web “normal” (estática) pero cuya creación ha sido dinámica (realizando procesos de modo que la página web devuelta no siempre es igual).
+
 ![google](http://grabilla.com/0510e-b945e107-fe33-4461-945c-87693607e9f9.png)
+
 #2. ¿que es lamp, wamp, mamp?
 
 ***LAMP:***LAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
