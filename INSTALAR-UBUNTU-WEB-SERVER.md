@@ -6,7 +6,5 @@
  
 #***Instalar Window server 2008.*** 
 
-#***Window Server 2008***
-
 [Window Server 2008](https://mega.co.nz/#!J9NlgILT!HB0wmc3hCWXAAxYa9DLKgk3uZ3WImKlx2umhjw7dIVo
 Incluir clave del archivo)
