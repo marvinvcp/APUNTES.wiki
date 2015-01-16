@@ -163,7 +163,7 @@ Es cierto que las bases de datos basadas en desarrollos No SQL están creciendo 
 
 #Ubuntu server 12.04:
 
--Requisitos mínimos
+***-Requisitos mínimos***
 
 -Procesador x86 a 1 GHz.
 
