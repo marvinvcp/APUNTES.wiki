@@ -176,3 +176,30 @@ Es cierto que las bases de datos basadas en desarrollos No SQL están creciendo 
 -Lector de CD-ROM, puerto USB o tarjeta de red.
 
 -Recomendado tener conexión a Internet puede ser útil.
+
+#Ubuntu server 09.04:
+
+***Requerimientos Minimos:***
+
+300 MHz x86 processor.
+ 
+64 MB of system memory (RAM).
+ 
+At least 4 GB of disk space (for full installation and swap space) 
+VGA graphics card capable of 640x480 resolution.
+ 
+CD-ROM drive or network card. 
+
+***Requerimientos Recomendados:*** 
+
+700 MHz x86 processor. 
+
+384 MB of system memory (RAM). 
+
+8 GB of disk space. 
+
+Graphics card capable of 1024x768 resolution. 
+
+Sound card. 
+
+A network or Internet connection. 
