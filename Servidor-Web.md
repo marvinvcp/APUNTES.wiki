@@ -160,3 +160,19 @@ Es cierto que las bases de datos basadas en desarrollos No SQL están creciendo 
 -Conexion a Internet puede ser util
 
 -Tarjetas Graphicas 915 o superior,Nvidia,ATI MODELO Redeon HD 2000
+
+#Ubuntu server 12.04:
+
+-Requisitos mínimos
+
+-Procesador x86 a 1 GHz.
+
+-Memoria RAM de 512 MiB.
+
+-Disco Duro de 15 GB (swap incluida).
+
+-Tarjeta gráfica y monitor capaz de soportar una resolución de 800×600.
+
+-Lector de CD-ROM, puerto USB o tarjeta de red.
+
+-Recomendado tener conexión a Internet puede ser útil.
