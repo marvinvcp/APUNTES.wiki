@@ -16,12 +16,15 @@
 
  4.Elegimos la opción : Crear un disco virtual ahora y apretamos a Crear.
  ![google](http://grabilla.com/05113-407677a6-fc43-493d-adfc-0fcd316b0f39.png)
+![google]()
 
  5.Elegimos la opción: VDI(VirtualBox Disk Image) y apretamos next 
 ![google](http://grabilla.com/05113-8e326865-da7b-4c54-98d4-a8699c92288c.png) 
+![google]()
 
  6.Lo dejamos y tal y como esta en: Reservado dinamicamente y apretamos next.
  ![google](http://grabilla.com/05113-2090cd41-476d-4c19-a328-1a5f64289df7.png)
+![google]()
 
  7. Dejamos el nombre que nos da y el tamaño, le damos a crear.
  ![google](http://grabilla.com/05113-481da563-19fb-46cd-90ac-9233a6d631f4.png)
@@ -74,3 +77,71 @@
 ![google](http://grabilla.com/05110-c98e35c6-5667-41a7-bc3d-f015ff6726c4.png)
 
 [Window Server 2008](https://mega.co.nz/#!J9NlgILT!HB0wmc3hCWXAAxYa9DLKgk3uZ3WImKlx2umhjw7dIVo)
+
+
+1.En primer lugar abrimos el programa Oracle VM VirtualBox.
+ ![google]()
+
+2.Apretamos a nueva y en nombre escribimos Windows Server, directamente se cambiara el tipo a Microsoft Windows.
+ ![google]()
+3.Dejamos tal y como esta el tamaño de memoria, con el que nos da es suficiente. Apretamos a next.
+ ![google]()
+
+4.Elegimos la opción : Crear un disco virtual ahora y apretamos a Crear.
+ ![google]()
+
+5.Elegimos la opción: VDI(VirtualBox Disk Image) y apretamos next
+ ![google]()
+
+6.Lo dejamos y tal y como esta en: Reservado dinamicamente y apretamos next.
+ ![google]()
+
+7. Dejamos el nombre que nos da y el tamaño, le damos a crear.
+ ![google]()
+
+8. En la ventana a la izquierda apretamos a la máquina que acabamos de crear, es este caso Windows Server1. 
+![google]()
+
+9.Se nos abrirá otra ventana en la que tendremos que seleccionar el disco de inicio, apretamos al icono pequeño de la derecha que es una carpeta y cargamos la imagen de Windows de nuestro disco duro, que previamente tendremos que descargar.
+![google]()
+
+ 
+10.A continuación se nos abrirá la máquina virtual y nos dara la opción para elegir el idioma que queramos.
+ ![google]()
+
+11. Apretamos a instalar ahora.
+ ![google]()
+
+12.A continuación nos pedirá la clave para activar Windows y desactivamos la opción de "Activar Windows automáticamente cuando me conecte a internet". Clave: YQGMW-MPWTJ-34KDK-48M3W-X4Q6V.
+ ![google]()
+
+13.Dejamos la opción que nos da por defecto.
+ ![google]()
+
+14. Aceptamos los términos de licencia de Windows.
+ ![google]()
+
+15.Escogemos la opción de instalación personalizada.
+ ![google]()
+
+16.Dejamos la opción que nos da por defecto y le damos a siguiente.
+ ![google]()
+
+17.Dejamos que se instale Windows
+ ![google]()
+
+18.A continuación cambiaremos el nombre de usuario y contraseña para poder seguir.
+ ![google]()
+
+19.Para finalizar nos fijaremos si la zona horaria esta bien,seguidamente nos meteremos en configurar funciones de red/conexión de área local/propiedades/protocolo de internet version 4/propiedades.
+ ![google]()
+
+20.Cambiamos la dirección IP y el servidor DNS preferido.
+ ![google]()
+
+21.Después nos vamos a "proporcionar nombre del equipo y dominio". Cambiamos el nombre del equipo.
+ ![google]()
+
+22.Ya habremos acabado el proceso y podemos trabajar con Windows Server.
+ ![google]()
+
