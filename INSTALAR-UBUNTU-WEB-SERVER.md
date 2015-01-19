@@ -16,7 +16,7 @@
 
  4.Elegimos la opción : Crear un disco virtual ahora y apretamos a Crear.
  ![google](http://grabilla.com/05113-407677a6-fc43-493d-adfc-0fcd316b0f39.png)
-![google]()
+
 
  5.Elegimos la opción: VDI(VirtualBox Disk Image) y apretamos next 
 ![google](http://grabilla.com/05113-8e326865-da7b-4c54-98d4-a8699c92288c.png) 
@@ -24,7 +24,7 @@
 
  6.Lo dejamos y tal y como esta en: Reservado dinamicamente y apretamos next.
  ![google](http://grabilla.com/05113-2090cd41-476d-4c19-a328-1a5f64289df7.png)
-![google]()
+
 
  7. Dejamos el nombre que nos da y el tamaño, le damos a crear.
  ![google](http://grabilla.com/05113-481da563-19fb-46cd-90ac-9233a6d631f4.png)
