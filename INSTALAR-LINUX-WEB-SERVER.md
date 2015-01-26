@@ -93,7 +93,7 @@ Finalmente, para comprobar que está todo correcto, nos vamos a nuestro navegado
 Ahora instalaremos phpmyadmin en nuestro servidor, para ello, escribiremos  
 ![phpmyadmin](http://grabilla.com/05119-09ffdf46-9d35-47af-9ead-f9b9c3ecf484.png)  
 Nos pedira que le digamos para que servidor lo queremos, en este caso elegiremos apache (pulsando espacio en la opción correcta)  
-![seleccion](http://grabilla.com/05119-8334cce9-f15f-413c-a6cd-2c025dcfb042.html)  
+![seleccion](http://grabilla.com/05119-8334cce9-f15f-413c-a6cd-2c025dcfb042.png)  
 Una vez seleccionado, la instalación continuará hasta el punto en que nos preguntará si queremos configurar la base de datos de phpmyadmin con dbconfig-common, donde le diremos que SI  
 ![dbconfig](http://grabilla.com/05119-5b9851da-a7fd-4156-9ecc-20cfa14d2373.png)  
 Nos pedirá la contraseña de mysql  
