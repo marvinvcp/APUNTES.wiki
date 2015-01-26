@@ -1,13 +1,5 @@
 INSTALAR LINUX WEB SERVER
 
-### [1. Instalar Apache](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#1-instalar-apache-1)
-### [2. Instalar MySql](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#2-instalar-mysql-1) 
-### [3. Instalar vsftpd](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#3-instalar-vsftpd-1)   
-### [4. Instalar Openssh](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#4-instalar-openssh-1)
-### [5. Instalar PHP5](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#5-instalar-php5-1)  
-### [6. Instalar phpMyAdmin](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#6-instalar-phpmyadmin-1)  
----  
-
 Una vez ya tenemos creada nuestra máquina virtual, en la que instalamos [Ubuntu Web Server](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Instalar-Ubuntu-Web-Server), vamos a instalar un servidor LAMP, para lo que necesitaremos Apache, MySql, vsftpd, openssh, PHP5 y phpMyAdmin.  
 
 ### 1. Instalar Apache  
