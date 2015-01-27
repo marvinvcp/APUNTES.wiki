@@ -33,7 +33,7 @@ nos pedirá la contraseña del usuario root que configuramos anteriormente. Desp
 Finalmente, para salir de MySql, tecleamos **quit** y volveremos al servidor.  
 [Volver](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#6-instalar-phpmyadmin-1)  
 
-### 3. Instalar vsftpd  
+# Instalar vsftpd  
 
 Vsftpd (Very Secure FTP Daemon) es un equipamiento lógico utilizado para implementar servidores de archivos a través del protocolo FTP. Para instalarlo y configurarlo en nuestro servidor, tendremos que hacer lo siguiente:  
 * Instalar vsftpd usando el comando ![vsftpd](http://grabilla.com/05118-9aa7812a-cda3-4ac1-9a28-390d29b8916a.png)  
@@ -57,11 +57,11 @@ Una vez se abre el editor, debemos buscar y modificar o descomentar (quitar la a
 Y con esto, hemos terminado de instalar y configurar vsftpd. 
 [Volver](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#6-instalar-phpmyadmin-1) 
 
-### 4. Instalar Openssh
+# Instalar Openssh
 Para instalar openssh en nuestro servidor, escribiremos el siguiente comando:  
 ![openssh](http://grabilla.com/05118-07702892-6f40-47b9-95b1-13fcc2587095.png)  
 
-### 5. Instalar PHP5  
+# Instalar PHP5  
 
 Para instalar PHP en nuestro servidor haremos lo siguiente:  
 ![php5](http://grabilla.com/05118-e6029a36-4def-450c-a28a-3dba8d293a5c.png)  
@@ -80,7 +80,7 @@ Si deseamos comprobar si esta instalado y configurado correctamente vamos a crea
 Finalmente, para comprobar que está todo correcto, nos vamos a nuestro navegador y escribimos la ip del servidor seguido de /info.php (192.xxx.xxx.xxx/info.php) y deberia aparecernos algo así:  
 ![phpok](http://grabilla.com/05118-357c9e5c-9aec-4242-90e8-0f5c107cd5f2.png)  
 
-### 6. Instalar phpMyAdmin  
+# Instalar phpMyAdmin  
 
 Ahora instalaremos phpmyadmin en nuestro servidor, para ello, escribiremos  
 ![phpmyadmin](http://grabilla.com/05119-09ffdf46-9d35-47af-9ead-f9b9c3ecf484.png)  
