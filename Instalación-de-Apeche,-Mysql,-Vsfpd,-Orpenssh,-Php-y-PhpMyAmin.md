@@ -95,3 +95,7 @@ Finalmente, para activar el módulo escribimos
 ![activar phpmyadmin](http://grabilla.com/05119-fa82b401-796b-4332-a2f5-8733ddebe3ae.png)  
 y finalmente reiniciamos apache para que acepte los cambios  
 ![restart](http://grabilla.com/05119-527e8175-0b79-4022-a81a-b4fbe9fa21b5.png)
+
+Una vez echo estos pasos pones este comando 
+ sudo cp -r wordpress /var/www/html hay que estar en la carpeta de html para poder ejecutar este conado 
+luego pones sudo  chmod 777 -R wordpress
