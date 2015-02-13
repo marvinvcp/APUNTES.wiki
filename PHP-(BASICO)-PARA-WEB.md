@@ -59,3 +59,5 @@ Para ello hemos de ir a la web **http://getbootstrap.com/getting-started/**
 y copiar el código siguiente:  
 
 ![](http://grabilla.com/0520d-9ddbcdc4-6805-4cb7-b2d6-978b57a716fe.png) 
+
+luego para aceder librerías para booststrap por cpn 
