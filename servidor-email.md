@@ -6,10 +6,15 @@
 2.Definir las características principales de los servidores de correo microsotf Exchange, Exim, postfix, qmail y sendamil. teniendo en cuenta los siguientes  aspectos:
 
 **Seguridad.**
+
 **Rendimiento.**
+
 **Sencillez configuración.** 
+
 **Interacción con smtp.**
+
 **Documentación disponible.**
+
 **tamaño comunidad.**
 
 3.¿que sin los webmail? Enumera los mas conocidos.
