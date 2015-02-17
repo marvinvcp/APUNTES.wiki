@@ -15,14 +15,29 @@ El servicio SMTP se instala automáticamente en el equipo donde está instalado 
 
 **Ventajas de usar SMTP**
 
-· Es un protocolo servidor, no cliente.
+·Ofrece una comunicación bidireccional entre tu servidor de correo web y tu cliente de correo electrónico
+Los correos están en todo momento en el servidor, por lo que se puede acceder a ellos desde cualquier lugar, teniendo un dispositivo con acceso a internet.
 
-· Le permite crear un número ilimitado de direcciones de correo electrónico en su servidor de correo, sin tener que preocuparse de los alias, etc.
+·Si la computadora se daña, se extravía o la roban los correos están seguros en el servidor
+Acceso y gestión fácil y rápida desde un dispositivo móvil, y al tener sincronización bidireccional lo que se haga en el móvil se refleja en el servidor, si eliminas un correo desde el móvil se elimina del servidor
 
 **Desventajas de usar SMTP**
-Necesita una IP publica.
+Si no tienes acceso a internet no podrás acceder a tu correo.
+
+Si la cantidad de correos que envias y recibes es mucha es necesario que tu proveedor de servicio de correo te proporcione una gran cantidad de espacio de almacenamiento.
+
 
 **POP:** El protocolo POP (Protocolo de oficina de correos), Permite recoger el correo electrónico en un servidor remoto. Posibilita consultar correos electrónicos recibidos sin estar conectados permanentemente a Internet. Puertos que utiliza según su versión: POP2 → TCP:109 POP3 → TCP:110 El protocolo POP2 ya no es usado.
+
+Ventajas:
+
+Poder utilizar un programa especializado en la gestión de correos para descargarlos a la computadora y poder leerlos posteriormente, aún sin tener conexión a internet.
+
+No es necesario tener un gran espacio de almacenamiento en nuestro servidor de correo, ya que todo se descarga a la computadora.
+
+Desventajas:POP 
+
+Si la computadora donde están almacenados los correos descargados se daña, es extraviada o robada también se pierden los correos.
 
 **POP3:**Es un protocolo estándar para recuperar correo electrónico. El protocolo POP3 controla la conexión entre un cliente de correo electrónico POP3 y un servidor donde se almacena el correo electrónico. El servicio POP3 emplea el protocolo POP3 para recuperar el correo electrónico desde un servidor de correo a un cliente de correo electrónico POP3.El protocolo POP3 tiene tres estados de proceso para controlar la conexión entre el servidor de correo y el cliente de correo electrónico POP3: el estado de autenticación, el estado de transacción y el estado de actualización.
 
