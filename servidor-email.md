@@ -14,7 +14,9 @@ Si hacemos una analogía con el correo postal, el protocolo SMTP sería el anál
 El servicio SMTP se instala automáticamente en el equipo donde está instalado el servicio POP3 para permitir que los usuarios envíen correo electrónico saliente. Cuando se crea un dominio mediante el servicio POP3, también se agrega al servicio SMTP, lo que permite a los buzones del dominio enviar correo electrónico saliente. El servicio SMTP del servidor de correo recibe el correo entrante y lo transfiere al almacén de correo.
 
 **Ventajas de usar SMTP**
-· Es un protocolo servidor, no cliente
+
+· Es un protocolo servidor, no cliente.
+
 · Le permite crear un número ilimitado de direcciones de correo electrónico en su servidor de correo, sin tener que preocuparse de los alias, etc.
 
 **Desventajas de usar SMTP**
@@ -33,7 +35,9 @@ Necesita una IP publica.
 *No necesita una dirección IP fija.*
 
 **Desventajas:**
+
 Los mensajes con copia oculta no son enrutados con su organización.
+
 Si usa un buzón POP3 para cada usuario, tiene que crear sus buzones de correo dos veces – una vez en el ISP y otra vez en Exchange server.
 
 **IMAP:**  El protocolo IMAP (Protocolo de acceso a mensajes de Internet) es un protocolo alternativo al de POP3, pero que ofrece más posibilidades. Ventajas sobre POP Al utilizar POP3, los clientes se conectan breve mente al servidor de correo, solamente el tiempo que les tome descargar los nuevos mensajes. Al utilizar IMAP, los clientes permanecen conectados el tiempo que su interfaz permanezca activa y descargan los mensajes bajo demanda (tiempos de respuesta más rápido).
