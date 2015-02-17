@@ -26,9 +26,11 @@ Necesita una IP publica.
 
 **Ventajas de usar POP3 para recuperar correo:**
 
-Simple
-Cualquier ISP puede soportarlo
-No necesita una dirección IP fija.
+*Simple*
+
+*Cualquier ISP puede soportarlo*
+
+*No necesita una dirección IP fija.*
 
 **Desventajas:**
 Los mensajes con copia oculta no son enrutados con su organización.
