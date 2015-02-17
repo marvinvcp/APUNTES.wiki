@@ -1,7 +1,8 @@
-crear pagina en github o wikipedia con las siguientes cuestiones.
+##Crear pagina en github o wikipedia con las siguientes cuestiones.##
 
 1. Diferencia entre SMTP Y POP,POP3, IMAP caracteristicas de cada uno, ventajas y desventajas, enlaces a paginas o vídeos de interés.
-2.Definir las caracteristicas principales de los servidores de correo microsotf Exchange, Exim, postfix, qmail y sendamil. teniendo en cuenta los siguientes  aspectos:
+
+2.Definir las características principales de los servidores de correo microsotf Exchange, Exim, postfix, qmail y sendamil. teniendo en cuenta los siguientes  aspectos:
 
 Seguridad.
 Rendimiento.
@@ -10,4 +11,6 @@ Interacción con smtp.
 Documentación disponible.
 tamaño comunidad.
 
-3.¿que sin los webmail? enumera los mas conocidos.
+3.¿que sin los webmail? Enumera los mas conocidos.
+
+4.Formar 4 grupos,cada uno dará las razones a un cliente para elegir un servidor web y no otro.
