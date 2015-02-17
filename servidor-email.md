@@ -24,9 +24,9 @@ Necesita una IP publica.
 
 **POP3:**Es un protocolo estándar para recuperar correo electrónico. El protocolo POP3 controla la conexión entre un cliente de correo electrónico POP3 y un servidor donde se almacena el correo electrónico. El servicio POP3 emplea el protocolo POP3 para recuperar el correo electrónico desde un servidor de correo a un cliente de correo electrónico POP3.El protocolo POP3 tiene tres estados de proceso para controlar la conexión entre el servidor de correo y el cliente de correo electrónico POP3: el estado de autenticación, el estado de transacción y el estado de actualización.
 
-**Ventajas de usar POP3 para recuperar correo
-Simple:**
+**Ventajas de usar POP3 para recuperar correo:**
 
+Simple
 Cualquier ISP puede soportarlo
 No necesita una dirección IP fija.
 
