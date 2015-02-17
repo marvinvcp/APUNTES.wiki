@@ -24,6 +24,16 @@ Necesita una IP publica.
 
 **POP3:**Es un protocolo estándar para recuperar correo electrónico. El protocolo POP3 controla la conexión entre un cliente de correo electrónico POP3 y un servidor donde se almacena el correo electrónico. El servicio POP3 emplea el protocolo POP3 para recuperar el correo electrónico desde un servidor de correo a un cliente de correo electrónico POP3.El protocolo POP3 tiene tres estados de proceso para controlar la conexión entre el servidor de correo y el cliente de correo electrónico POP3: el estado de autenticación, el estado de transacción y el estado de actualización.
 
+Ventajas de usar POP3 para recuperar correo
+Simple:
+
+Cualquier ISP puede soportarlo
+No necesita una dirección IP fija.
+
+Desventajas
+Los mensajes con copia oculta no son enrutados con su organización.
+Si usa un buzón POP3 para cada usuario, tiene que crear sus buzones de correo dos veces – una vez en el ISP y otra vez en Exchange server.
+
 **IMAP:**  El protocolo IMAP (Protocolo de acceso a mensajes de Internet) es un protocolo alternativo al de POP3, pero que ofrece más posibilidades. Ventajas sobre POP Al utilizar POP3, los clientes se conectan breve mente al servidor de correo, solamente el tiempo que les tome descargar los nuevos mensajes. Al utilizar IMAP, los clientes permanecen conectados el tiempo que su interfaz permanezca activa y descargan los mensajes bajo demanda (tiempos de respuesta más rápido).
 
 2.Definir las características principales de los servidores de correo microsotf Exchange, Exim, postfix, qmail y sendamil. teniendo en cuenta los siguientes  aspectos:
