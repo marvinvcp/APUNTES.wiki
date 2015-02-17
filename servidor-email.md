@@ -13,24 +13,24 @@ Si hacemos una analogía con el correo postal, el protocolo SMTP sería el anál
 
 El servicio SMTP se instala automáticamente en el equipo donde está instalado el servicio POP3 para permitir que los usuarios envíen correo electrónico saliente. Cuando se crea un dominio mediante el servicio POP3, también se agrega al servicio SMTP, lo que permite a los buzones del dominio enviar correo electrónico saliente. El servicio SMTP del servidor de correo recibe el correo entrante y lo transfiere al almacén de correo.
 
-Ventajas de usar SMTP
+**Ventajas de usar SMTP**
 · Es un protocolo servidor, no cliente
 · Le permite crear un número ilimitado de direcciones de correo electrónico en su servidor de correo, sin tener que preocuparse de los alias, etc.
 
-Desventajas de usar SMTP
+**Desventajas de usar SMTP**
 Necesita una IP publica.
 
 **POP:** El protocolo POP (Protocolo de oficina de correos), Permite recoger el correo electrónico en un servidor remoto. Posibilita consultar correos electrónicos recibidos sin estar conectados permanentemente a Internet. Puertos que utiliza según su versión: POP2 → TCP:109 POP3 → TCP:110 El protocolo POP2 ya no es usado.
 
 **POP3:**Es un protocolo estándar para recuperar correo electrónico. El protocolo POP3 controla la conexión entre un cliente de correo electrónico POP3 y un servidor donde se almacena el correo electrónico. El servicio POP3 emplea el protocolo POP3 para recuperar el correo electrónico desde un servidor de correo a un cliente de correo electrónico POP3.El protocolo POP3 tiene tres estados de proceso para controlar la conexión entre el servidor de correo y el cliente de correo electrónico POP3: el estado de autenticación, el estado de transacción y el estado de actualización.
 
-Ventajas de usar POP3 para recuperar correo
-Simple:
+**Ventajas de usar POP3 para recuperar correo
+Simple:**
 
 Cualquier ISP puede soportarlo
 No necesita una dirección IP fija.
 
-Desventajas
+**Desventajas:**
 Los mensajes con copia oculta no son enrutados con su organización.
 Si usa un buzón POP3 para cada usuario, tiene que crear sus buzones de correo dos veces – una vez en el ISP y otra vez en Exchange server.
 
